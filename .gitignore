@@ -1,0 +1,17 @@
+# .gitignore
+
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# Build outputs
+/.next/
+/dist/
+
+# Local environment variables
+.env
+.env.local
+
+# macOS
+.DS_Store
