@@ -72,3 +72,4 @@ npm install firebase --legacy-peer-deps
 - If dependencies fail to install due to disk space, clear space and retry.
 - If chat says the key is missing, ensure `.env.local` is created and dev server restarted.
 
+test
